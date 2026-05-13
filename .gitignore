@@ -1,0 +1,42 @@
+# --- Environment & secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+*.egg
+dist/
+build/
+
+# --- Node / frontend ---
+frontend/node_modules/
+frontend/dist/
+
+# --- OS & editors ---
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+*~
+
+# --- LangSmith / local traces (optional dumps) ---
+langsmith_trace/
+
+# --- Logs & coverage ---
+*.log
+.coverage
+htmlcov/
+coverage.xml
